@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Faezeh Siavashi, Ph.D.</title>
-  <meta name="description" content="Systems Engineer — MBSE, functional safety (ISO 26262), and automotive software platform integration.">
+  <meta name="description" content="Faezeh Siavashi, Ph.D. Researcher in software safety assurance, MBSE, and AI-assisted regulatory compliance. Postdoctoral Fellow, McMaster University.">
+  <link rel="icon" href="favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
   <style>
@@ -388,57 +389,69 @@
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; }
     }
+
+    /* ── ADDITIONS ── */
+    .sub-label {
+      font-family: var(--mono); font-size: 12px; color: var(--accent2);
+      letter-spacing: 0.1em; text-transform: uppercase;
+      margin: 0.5rem 0 0.25rem;
+    }
+    .sub-label + .timeline, .sub-label + .news-list { margin-bottom: 2.5rem; }
+    nav { gap: 1.5rem; }
+    .nav-brand { flex-shrink: 0; }
+    .nav-links { min-width: 0; }
+    .pub-authors strong { color: var(--text); font-weight: 500; }
+    .proj-meta { font-family: var(--mono); font-size: 11.5px; color: var(--accent2); margin-top: 0.6rem; }
+    .edu-thesis { font-size: 12.5px; color: var(--muted); margin-top: 0.4rem; font-style: italic; }
   </style>
 </head>
 <body>
 
 <nav>
-  <a href="#" class="nav-brand">fs.research</a>
+  <a href="#top" class="nav-brand">fs.research</a>
   <ul class="nav-links">
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#education">Education</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#projects">Projects</a></li>
     <li><a href="#publications">Publications</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#teaching">Teaching</a></li>
     <li><a href="#awards">Awards</a></li>
-    <li><a href="#skills">Skills</a></li>
+    <li><a href="#news">News</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
 
 <!-- HERO -->
-<div class="hero">
+<div class="hero" id="top">
   <div class="hero-grid">
     <div>
-      <div class="hero-eyebrow">MBSE · Automotive · Formal V&amp;V</div>
+      <div class="hero-eyebrow">Safety Assurance · MBSE · AI for Compliance</div>
       <h1 class="hero-name">Faezeh<br><em>Siavashi</em>, Ph.D.</h1>
       <p class="hero-title">
-        Postdoctoral Research Fellow — Systems Engineering<br>
+        Postdoctoral Research Fellow, Department of Computing and Software<br>
+        McMaster Centre for Software Certification (McSCert)<br>
         McMaster University · Hamilton, ON
       </p>
       <p class="hero-bio">
-        I'm an <strong>Engineer &amp; Researcher</strong> with 12+ years across research, data
-        engineering, automation, and software leadership roles. My core expertise is
-        <strong>Model-Based Systems Engineering</strong> (MBSE) and formal verification &amp;
-        validation (V&amp;V) for safety-critical, embedded, and distributed systems. I've worked
-        on V&amp;V for healthcare devices and automotive safety modeling, and I'm currently
-        focused on <strong>privacy assurance for mHealth applications</strong> using AI and
-        model-driven engineering.
+        I am a <strong>researcher and engineer</strong> working on formal, model-based, and
+        AI-assisted methods for assuring that safety-critical software complies with the
+        standards and regulations that govern it. I bring 12+ years across academic research
+        and industry roles in automotive, medical devices, and data engineering. My current
+        work focuses on <strong>LLM-based formalization of regulation</strong>,
+        <strong>assurance of AI-enabled safety-critical systems</strong>, and
+        <strong>model interoperability in MBSE</strong>.
       </p>
       <div class="hero-links">
-        <a class="btn btn-primary" href="https://scholar.google.com/citations?hl=en&user=3LmJakUAAAAJ" target="_blank">
-          ↗ Google Scholar
-        </a>
-        <a class="btn btn-ghost" href="https://linkedin.com/in/faezeh-siavashi" target="_blank">
-          LinkedIn
-        </a>
-        <a class="btn btn-ghost" href="http://github.com/fasia" target="_blank">
-          GitHub
-        </a>
+        <a class="btn btn-primary" href="https://scholar.google.com/citations?hl=en&user=3LmJakUAAAAJ" target="_blank" rel="noopener">↗ Google Scholar</a>
+        <a class="btn btn-ghost" href="Siavashi_CV.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+        <a class="btn btn-ghost" href="https://orcid.org/0000-0001-8072-6167" target="_blank" rel="noopener">ORCID</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/faezeh-siavashi/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/fasia" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
     <div class="hero-avatar-wrap">
       <div class="avatar-ring">
         <div class="avatar-inner">
-          <!-- Replace src with your actual photo path if available -->
           <img src="./images/avatar.png" alt="Faezeh Siavashi"
                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
           <div class="avatar-placeholder" style="display:none">🔬</div>
@@ -448,143 +461,70 @@
   </div>
 </div>
 
-<!-- AREAS OF EXPERTISE -->
+<!-- RESEARCH -->
 <section id="research">
-  <div class="section-label">Areas of Expertise</div>
+  <div class="section-label">Research</div>
   <div class="interests-grid reveal">
     <div class="interest-card">
-      <div class="interest-icon">🔐</div>
-      <div class="interest-title">Privacy Policy Modeling &amp; LLMs</div>
-      <div class="interest-desc">Schema-guided large language models for extracting and formalizing privacy policies, supporting privacy assurance for mHealth applications (ORF-funded project).</div>
-    </div>
-    <div class="interest-card">
-      <div class="interest-icon">⚙️</div>
-      <div class="interest-title">Model Transformation &amp; MBSE</div>
-      <div class="interest-desc">SysML–AUTOSAR model transformation, interface traceability, and architecture consistency across system and software boundaries.</div>
+      <div class="interest-icon">📜</div>
+      <div class="interest-title">Formalizing Regulation with LLMs</div>
+      <div class="interest-desc">Metamodel-guided pipelines that translate legislative and standards text into machine-analyzable models, enabling automated compliance checking over evolving regulation.</div>
     </div>
     <div class="interest-card">
       <div class="interest-icon">🛡️</div>
-      <div class="interest-title">Functional Safety (ISO 26262)</div>
-      <div class="interest-desc">HARA, V-model lifecycle, requirements traceability, and system health &amp; safety mechanism verification for embedded platforms.</div>
+      <div class="interest-title">Assurance of AI-Enabled Safety-Critical Systems</div>
+      <div class="interest-desc">Verification, traceability, and certification arguments for systems whose behavior is partly learned, in the automotive (ISO 26262) and medical device domains.</div>
+    </div>
+    <div class="interest-card">
+      <div class="interest-icon">⚙️</div>
+      <div class="interest-title">Model Interoperability in MBSE</div>
+      <div class="interest-desc">Automated model transformation across heterogeneous engineering toolchains (SysML to AUTOSAR), preserving consistency and traceability between system architecture and software design.</div>
     </div>
     <div class="interest-card">
       <div class="interest-icon">🔍</div>
-      <div class="interest-title">Software Verification &amp; Testing</div>
-      <div class="interest-desc">Model-based and mutation testing for distributed systems, with a focus on robustness evaluation and reliability.</div>
+      <div class="interest-title">Foundations: Model-Based Testing</div>
+      <div class="interest-desc">Model-based and mutation testing for assessing the functionality, robustness, and vulnerability of distributed systems and web services.</div>
     </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-label">Experience</div>
-  <div class="timeline reveal">
-
-    <div class="timeline-item">
-      <div class="tl-date">
-        <div class="tl-dot"></div>
-        Jun 2022 – Present
-      </div>
-      <div>
-        <div class="tl-role">Postdoctoral Research Fellow — Systems Engineering</div>
-        <div class="tl-org">McMaster University · Hamilton, ON</div>
-        <div class="tl-desc">
-          Currently leading an <strong>Ontario Research Fund (ORF)</strong>-funded project on
-          privacy policy modeling for mHealth applications, developing a schema-guided LLM
-          approach to extract and formalize privacy requirements. Earlier in this role, partnered
-          with Stellantis on automotive software platform integration — leading SysML-based
-          architecture model transformation and authoring verification artifacts aligned with
-          ISO 26262, recognized with the TCSE Distinguished Synergy Award (2024).
-        </div>
-      </div>
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">Research Projects</div>
+  <div class="sub-label">Current</div>
+  <div class="interests-grid reveal" style="margin-bottom: 2.5rem;">
+    <div class="interest-card">
+      <div class="interest-title"><a href="https://www.eng.mcmaster.ca/cas/news/computing-and-software-professor-awarded-4-million-to-develop-mobile-health-solutions-and-expertise-in-ontario/" target="_blank" rel="noopener" style="color: inherit;">Ontario Research Fund: Mobile Health</a></div>
+      <div class="interest-desc">CAD $4M program for accelerating and automating mobile health (mHealth) innovation to improve patient care.</div>
+      <div class="proj-meta">Senior researcher · PI: R. Paige · 2023 – present</div>
     </div>
-
-    <div class="timeline-item">
-      <div class="tl-date">
-        <div class="tl-dot"></div>
-        Jan 2022 – Aug 2022
-      </div>
-      <div>
-        <div class="tl-role">Data Engineer</div>
-        <div class="tl-org">CubiCasa · Helsinki, Finland</div>
-        <div class="tl-desc">
-          Designed sensor data annotation pipelines for perception model training datasets, and
-          built APIs and web services for automated model benchmarking and performance evaluation
-          across machine learning pipelines.
-        </div>
-      </div>
+    <div class="interest-card">
+      <div class="interest-title">General Motors: Continuous Compliance</div>
+      <div class="interest-desc">Boundary objects for maintaining regulatory alignment across automotive engineering artifacts, in collaboration with Gran Sasso Science Institute (GSSI), Italy.</div>
+      <div class="proj-meta">Project lead (McMaster) · 2024 – present</div>
     </div>
-
-    <div class="timeline-item">
-      <div class="tl-date">
-        <div class="tl-dot"></div>
-        Aug 2020 – Jan 2022
-      </div>
-      <div>
-        <div class="tl-role">Lead Software Engineer</div>
-        <div class="tl-org">Wishadish Oy · Espoo, Finland</div>
-        <div class="tl-desc">
-          Architected microservices and distributed system components for smart city mobility
-          platforms, defining service interfaces and integration contracts. Set technical
-          roadmaps, mentored junior engineers, and coordinated delivery across Agile sprints.
-        </div>
-      </div>
+    <div class="interest-card">
+      <div class="interest-title">NRC: Secure Connected and Automated Vehicles</div>
+      <div class="interest-desc">Intelligent and Federated User Secure Environment for Connected and Automated Vehicles, National Research Council Canada.</div>
+      <div class="proj-meta">Postdoctoral researcher · Sep 2026 – present</div>
     </div>
-
-    <div class="timeline-item">
-      <div class="tl-date">
-        <div class="tl-dot"></div>
-        Mar 2019 – May 2020
-      </div>
-      <div>
-        <div class="tl-role">Software Automation Engineer</div>
-        <div class="tl-org">GE Healthcare · Helsinki, Finland</div>
-        <div class="tl-desc">
-          Developed automated test frameworks for safety-critical embedded medical monitoring
-          devices — alarm management, vital sign measurement, and blood pressure modules —
-          with system-level test suites traceable to functional safety requirements under
-          IEC 62304 and V-model lifecycle verification.
-        </div>
-      </div>
-    </div>
-
-    <div class="timeline-item">
-      <div class="tl-date">
-        <div class="tl-dot"></div>
-        Jan 2014 – Apr 2020
-      </div>
-      <div>
-        <div class="tl-role">Researcher / Ph.D. Candidate — Software Engineering</div>
-        <div class="tl-org">Åbo Akademi University · Turku, Finland</div>
-        <div class="tl-desc">
-          Developed model-based testing frameworks for distributed web services, including
-          mutation testing and robustness evaluation techniques, with experimental validation
-          published in peer-reviewed venues.
-        </div>
-      </div>
-    </div>
-
   </div>
-</section>
-
-<!-- EDUCATION -->
-<section id="education">
-  <div class="section-label">Education</div>
+  <div class="sub-label">Past</div>
   <div class="interests-grid reveal">
     <div class="interest-card">
-      <div class="interest-icon">🎓</div>
-      <div class="interest-title">Ph.D., Software Engineering</div>
-      <div class="interest-desc">Åbo Akademi University · Finland</div>
+      <div class="interest-title"><a href="https://brighterworld.mcmaster.ca/articles/federal-government-invests-10m-in-mcmaster-automotive-and-aerospace-electrification-hub/" target="_blank" rel="noopener" style="color: inherit;">FedDev Automotive (McMaster and Stellantis)</a></div>
+      <div class="interest-desc">CAD $10M federal program on next-generation vehicle technologies; model interoperability stream with Stellantis N.V.</div>
+      <div class="proj-meta">Stream lead · 2022 – 2023</div>
     </div>
     <div class="interest-card">
-      <div class="interest-icon">🎓</div>
-      <div class="interest-title">M.Sc., Embedded Computing</div>
-      <div class="interest-desc">Åbo Akademi University · Finland</div>
+      <div class="interest-title"><a href="https://research.abo.fi/en/projects/megamodelling-at-runtime" target="_blank" rel="noopener" style="color: inherit;">MegaModelling at Runtime</a></div>
+      <div class="interest-desc">EU-funded project on a scalable model-based framework for continuous development and runtime validation of complex systems.</div>
+      <div class="proj-meta">Åbo Akademi University · 2018 – 2020</div>
     </div>
     <div class="interest-card">
-      <div class="interest-icon">🎓</div>
-      <div class="interest-title">B.Sc., Software Engineering</div>
-      <div class="interest-desc">Azad University of Tehran · Iran</div>
+      <div class="interest-title"><a href="https://research.abo.fi/en/projects/practical-applications-of-model-based-technologies-to-continuous-" target="_blank" rel="noopener" style="color: inherit;">PAM Project</a></div>
+      <div class="interest-desc">Practical applications of model-based technologies to continuous integration and testing methodologies.</div>
+      <div class="proj-meta">Åbo Akademi University · 2012 – 2015</div>
     </div>
   </div>
 </section>
@@ -597,64 +537,132 @@
     <div class="pub-card">
       <div class="pub-venue">Journal · SoSyM 2026</div>
       <div class="pub-title">
-        <a href="https://doi.org/10.1007/s10270-026-01376-8" target="_blank">
-          Integrating SysML and AUTOSAR Model Transformation in Automotive MBSE
-        </a>
+        <a href="https://doi.org/10.1007/s10270-026-01376-8" target="_blank" rel="noopener">Integrating SysML and AUTOSAR: Model Transformation in Automotive MBSE</a>
       </div>
-      <div class="pub-authors">F. Siavashi et al. · Software and Systems Modeling</div>
-      <span class="pub-badge">Latest</span>
+      <div class="pub-authors"><strong>F. Siavashi</strong>, H. Hoyos Rodriguez, V. Pantelic, M. Jaskolka, A. Verde, M. Lawford, R. Paige · Software and Systems Modeling</div>
     </div>
 
     <div class="pub-card">
-      <div class="pub-venue">Conference · IEEE ISSREW 2024</div>
+      <div class="pub-venue">Workshop · MODELS-C 2026</div>
+      <div class="pub-title">Privacy Policy Modeling using Metamodel-Guided LLMs</div>
+      <div class="pub-authors"><strong>F. Siavashi</strong>, K. Dagenais, A. Patel, R. Paige · ACM/IEEE MODELS Companion</div>
+      <span class="pub-badge">To appear</span>
+    </div>
+
+    <div class="pub-card">
+      <div class="pub-venue">Workshop · IEEE ISSREW 2024</div>
       <div class="pub-title">Using Boundary Objects for Continuous Compliance in Automotive Development</div>
-      <div class="pub-authors">F. Siavashi et al.</div>
+      <div class="pub-authors">A. Shenouda, T. Santilli, <strong>F. Siavashi</strong>, T. Chiang, N. Annable, H. Hoyos Rodriguez, R. Paige, P. Pelliccione, M. Lawford, A. Wassyng, et al.</div>
     </div>
 
     <div class="pub-card">
-      <div class="pub-venue">Conference · IEEE ISSREW 2023</div>
-      <div class="pub-title">Bridging System Architecture and Software Design Using Model Transformation</div>
-      <div class="pub-authors">F. Siavashi et al.</div>
+      <div class="pub-venue">Workshop · IEEE ISSREW 2023</div>
+      <div class="pub-title">Bridging the Gap Between System Architecture and Software Design Using Model Transformation</div>
+      <div class="pub-authors"><strong>F. Siavashi</strong>, H. Hoyos Rodriguez, V. Pantelic, M. Lawford, R. F. Paige, M. Jaskolka, G. Hou, A. Verde</div>
       <span class="pub-badge">Best Industrial Paper Runner-Up</span>
     </div>
 
     <div class="pub-card">
       <div class="pub-venue">Conference · IEEE QRS 2018</div>
       <div class="pub-title">Vulnerability Assessment of Web Services with Model-Based Mutation Testing</div>
-      <div class="pub-authors">F. Siavashi et al.</div>
+      <div class="pub-authors"><strong>F. Siavashi</strong>, D. Truscan, J. Vain</div>
+    </div>
+
+    <div class="pub-card">
+      <div class="pub-venue">Conference · ICSOFT-EA 2016</div>
+      <div class="pub-title">On Mutating UPPAAL Timed Automata to Assess Robustness of Web Services</div>
+      <div class="pub-authors"><strong>F. Siavashi</strong>, D. Truscan, J. Vain</div>
+      <span class="pub-badge">Best Student Paper Award</span>
     </div>
 
   </div>
   <div style="margin-top: 1.5rem;">
-    <a class="btn btn-ghost" href="https://scholar.google.com/citations?hl=en&user=3LmJakUAAAAJ" target="_blank">
-      View all publications on Google Scholar ↗
-    </a>
+    <a class="btn btn-ghost" href="https://scholar.google.com/citations?hl=en&user=3LmJakUAAAAJ" target="_blank" rel="noopener">View all publications on Google Scholar ↗</a>
   </div>
 </section>
 
-<!-- AWARDS -->
-<section id="awards">
-  <div class="section-label">Awards &amp; Recognition</div>
-  <div class="news-list reveal">
-    <div class="news-item">
-      <span class="news-date">2024</span>
-      <span class="news-text"><strong>TCSE Distinguished Synergy Award</strong> — for industry collaboration with Stellantis (McSCert).</span>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-label">Experience</div>
+
+  <div class="sub-label">Academic</div>
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="tl-date"><div class="tl-dot"></div>Jun 2022 – Present</div>
+      <div>
+        <div class="tl-role">Postdoctoral Research Fellow</div>
+        <div class="tl-org">Dept. of Computing and Software, McMaster University · Hamilton, ON</div>
+        <div class="tl-desc">
+          Senior researcher in the Ontario Research Fund mHealth program, where I designed a
+          metamodel-guided LLM pipeline that formalizes privacy legislation for automated
+          compliance checking. Led the McMaster–Stellantis model interoperability stream (SysML
+          to AUTOSAR transformation aligned with ISO 26262), recognized with the IEEE TCSE
+          Distinguished Synergy Award (2024). Lead McMaster's side of a GM-supported project on
+          continuous compliance with GSSI, Italy, and co-supervise researchers on an NRC-funded
+          connected-vehicle security project.
+        </div>
+      </div>
     </div>
-    <div class="news-item">
-      <span class="news-date">2023</span>
-      <span class="news-text"><strong>Best Industrial Paper Runner-Up</strong> — International Symposium on Software Reliability Engineering (ISSRE).</span>
+    <div class="timeline-item">
+      <div class="tl-date"><div class="tl-dot"></div>Jan 2014 – Apr 2020</div>
+      <div>
+        <div class="tl-role">Researcher / Ph.D. Candidate, Software Engineering</div>
+        <div class="tl-org">Åbo Akademi University · Turku, Finland</div>
+        <div class="tl-desc">
+          Researched quality evaluation of web services through automated test generation,
+          combining model-based and mutation testing to assess robustness and vulnerabilities.
+          Developed a test automation framework for generating mutants from models.
+        </div>
+      </div>
     </div>
-    <div class="news-item">
-      <span class="news-date">2016</span>
-      <span class="news-text"><strong>Best Student Paper Award</strong> — International Conference on Software Engineering and Applications (ICSEA).</span>
+    <div class="timeline-item">
+      <div class="tl-date"><div class="tl-dot"></div>Apr 2013 – Dec 2013</div>
+      <div>
+        <div class="tl-role">Research Assistant, Software Engineering</div>
+        <div class="tl-org">Åbo Akademi University · Turku, Finland</div>
+        <div class="tl-desc">Research on model-based testing techniques for real-time systems and web services.</div>
+      </div>
     </div>
-    <div class="news-item">
-      <span class="news-date">2016</span>
-      <span class="news-text"><strong>Grace Hopper Scholarship</strong> — Women in Computing Conference.</span>
+  </div>
+
+  <div class="sub-label">Industry</div>
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="tl-date"><div class="tl-dot"></div>Mar 2022 – Aug 2022</div>
+      <div>
+        <div class="tl-role">Data Engineer</div>
+        <div class="tl-org">CubiCasa · Helsinki, Finland</div>
+        <div class="tl-desc">
+          Built annotation tools and data pipelines for video and image data used in
+          computer-vision training for building information modelling (BIM), and developed APIs
+          and web services for benchmarking machine learning model performance.
+        </div>
+      </div>
     </div>
-    <div class="news-item">
-      <span class="news-date">2015</span>
-      <span class="news-text"><strong>Research Excellence Award</strong> — Ulla Tuominen Research Foundation.</span>
+    <div class="timeline-item">
+      <div class="tl-date"><div class="tl-dot"></div>Aug 2020 – Jan 2022</div>
+      <div>
+        <div class="tl-role">Lead Software Engineer</div>
+        <div class="tl-org">Wishadish Oy · Espoo, Finland</div>
+        <div class="tl-desc">
+          Led design and development of web service APIs for smart city lifestyle and logistics
+          platforms. Responsible for data modeling and analysis, milestone planning, and
+          mentoring junior developers.
+        </div>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="tl-date"><div class="tl-dot"></div>Mar 2019 – Apr 2020</div>
+      <div>
+        <div class="tl-role">Software Automation Engineer</div>
+        <div class="tl-org">GE Healthcare · Helsinki, Finland</div>
+        <div class="tl-desc">
+          Verified and tested hospital bedside monitors, including critical alarm functionality
+          and the invasive blood pressure module. Designed test suites from monitor
+          specifications, set up pipelines for automated test execution, and analyzed
+          failure-mode scenarios.
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -730,25 +738,176 @@
   </div>
 </section>
 
+<!-- TEACHING & SUPERVISION -->
+<section id="teaching">
+  <div class="section-label">Teaching &amp; Supervision</div>
+
+  <div class="sub-label">Teaching</div>
+  <div class="news-list reveal">
+    <div class="news-item">
+      <span class="news-date">2023</span>
+      <span class="news-text"><strong>Industry tutorials</strong> on FedDev project deliverables for Stellantis N.V. engineering staff (two sessions), McMaster University.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2018</span>
+      <span class="news-text"><strong>Teaching assistant</strong>, Python Programming, Department of Computer Science, Åbo Akademi University.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2017</span>
+      <span class="news-text"><strong>Teaching assistant</strong>, Developing Web Applications and Services, Department of Computer Science, Åbo Akademi University.</span>
+    </div>
+  </div>
+
+  <div class="sub-label">Courses prepared to teach</div>
+  <div class="skill-tags reveal" style="margin-bottom: 2.5rem;">
+    <span class="tag">Software Testing and Verification</span>
+    <span class="tag">Requirements Engineering</span>
+    <span class="tag">Software Architecture and Design</span>
+    <span class="tag">Model-Driven Engineering</span>
+    <span class="tag">Software Safety and Certification</span>
+    <span class="tag">Machine Learning for Software Engineering</span>
+    <span class="tag">Introduction to Programming (Python)</span>
+    <span class="tag">Web Applications and Services</span>
+  </div>
+
+  <div class="sub-label">Student supervision</div>
+  <div class="news-list reveal">
+    <div class="news-item">
+      <span class="news-date">2024</span>
+      <span class="news-text"><strong>Anthoney Shenouda</strong> (M.Sc. co-supervision), continuous compliance of automotive systems, McMaster University; GM project. Co-author, ISSREW 2024.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2024</span>
+      <span class="news-text"><strong>Mitchell Weingust</strong> (undergraduate), ORF mHealth project with Cattleytics on mobile health applications for the dairy industry; McMaster Summer Research Poster Showcase award.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2024</span>
+      <span class="news-text"><strong>Undergraduate research team</strong>, Sheridan College Centre for Applied AI, imminent fracture risk prediction using machine learning; ORF mHealth project with Naryant.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2023</span>
+      <span class="news-text"><strong>Akanksha Nehete</strong> (undergraduate), ORF mHealth project, deep learning for retinal fundus image segmentation and diabetic retinopathy analysis.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2023</span>
+      <span class="news-text"><strong>Rawan Mahdi</strong> (undergraduate), ORF mHealth project, explainable AI for medical diagnosis.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2022</span>
+      <span class="news-text"><strong>Justin Dang</strong> (undergraduate), Stellantis project, improving the model-based systems engineering process.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2015</span>
+      <span class="news-text"><strong>Melvin Mathews</strong> (M.Sc. co-supervision), GeM: a generic tool for mutation testing, Åbo Akademi University.</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE -->
+<section id="service">
+  <div class="section-label">Professional Service</div>
+  <div class="news-list reveal">
+    <div class="news-item">
+      <span class="news-date">2026</span>
+      <span class="news-text">Program committee, <strong>MODELS Artifact Evaluation Track</strong> (MODELS-AE).</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2024</span>
+      <span class="news-text">Program committee, <strong>ACM/IEEE MODELS</strong>.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2024</span>
+      <span class="news-text">Journal reviewer, <strong>ACM TOSEM</strong> and <strong>Software and Systems Modeling (SoSyM)</strong>.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2017, 2018</span>
+      <span class="news-text">Paper and scholarship reviewer, <strong>Grace Hopper Celebration</strong>, Software Engineering Track.</span>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section id="awards">
+  <div class="section-label">Awards &amp; Recognition</div>
+  <div class="news-list reveal">
+    <div class="news-item">
+      <span class="news-date">2024</span>
+      <span class="news-text"><strong>IEEE TCSE Distinguished Synergy Award</strong>, IEEE Technical Council on Software Engineering; awarded annually to one industry–academia research collaboration, for the McMaster–Stellantis partnership.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2023</span>
+      <span class="news-text"><strong>Best Industrial Paper Runner-Up</strong>, IEEE International Symposium on Software Reliability Engineering (ISSRE).</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2021</span>
+      <span class="news-text"><strong>AWS Machine Learning Scholarship</strong>, Amazon Web Services.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2016</span>
+      <span class="news-text"><strong>Best Student Paper Award</strong>, International Conference on Software Engineering and Applications (ICSOFT).</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2016</span>
+      <span class="news-text"><strong>Grace Hopper Celebration Scholarship</strong>, AnitaB.org.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2015</span>
+      <span class="news-text"><strong>Research Excellence Award</strong>, Ulla Tuominen Foundation, Finland.</span>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-label">Education</div>
+  <div class="interests-grid reveal">
+    <div class="interest-card">
+      <div class="interest-icon">🎓</div>
+      <div class="interest-title">Ph.D., Software Engineering</div>
+      <div class="interest-desc">Åbo Akademi University · Finland · 2014 – 2020</div>
+      <div class="edu-thesis"><a href="https://www.doria.fi/handle/10024/176843" target="_blank" rel="noopener" style="color: inherit;">Model-Based Verification and Testing of Web Services: Functionality, Robustness and Vulnerability Analysis</a></div>
+    </div>
+    <div class="interest-card">
+      <div class="interest-icon">🎓</div>
+      <div class="interest-title">M.Sc., Embedded Computing</div>
+      <div class="interest-desc">Åbo Akademi University · Finland · 2010 – 2012</div>
+      <div class="edu-thesis">Modelling Critical Systems with Time Constraints in Event-B</div>
+    </div>
+    <div class="interest-card">
+      <div class="interest-icon">🎓</div>
+      <div class="interest-title">B.Sc., Software Engineering</div>
+      <div class="interest-desc">Azad University of Tehran · Iran · 2001 – 2006</div>
+    </div>
+  </div>
+</section>
+
 <!-- NEWS -->
 <section id="news">
   <div class="section-label">News</div>
   <div class="news-list reveal">
     <div class="news-item">
+      <span class="news-date">Sep 2026</span>
+      <span class="news-text">Joined the NRC-funded project on intelligent and federated secure environments for connected and automated vehicles.</span>
+    </div>
+    <div class="news-item">
       <span class="news-date">2026</span>
-      <span class="news-text">Currently leading an <strong>Ontario Research Fund (ORF)</strong> project on mHealth privacy assurance, with a paper in progress on <em>Privacy Policy Modeling using Schema-Guided LLMs</em>.</span>
+      <span class="news-text">Paper accepted at <strong>MODELS-C 2026</strong>: <em>Privacy Policy Modeling using Metamodel-Guided LLMs</em>.</span>
+    </div>
+    <div class="news-item">
+      <span class="news-date">2026</span>
+      <span class="news-text">Serving on the <strong>MODELS 2026 Artifact Evaluation</strong> program committee.</span>
     </div>
     <div class="news-item">
       <span class="news-date">May 2026</span>
-      <span class="news-text">New journal paper published in <a href="https://doi.org/10.1007/s10270-026-01376-8" target="_blank">Software and Systems Modeling (SoSyM)</a>.</span>
+      <span class="news-text">New journal paper published in <a href="https://doi.org/10.1007/s10270-026-01376-8" target="_blank" rel="noopener">Software and Systems Modeling (SoSyM)</a>.</span>
     </div>
     <div class="news-item">
       <span class="news-date">2024</span>
-      <span class="news-text">Our team at McSCert received the <strong>TCSE Distinguished Synergy Award</strong> for the Stellantis collaboration 🎉</span>
+      <span class="news-text">Our team at McSCert received the <strong>IEEE TCSE Distinguished Synergy Award</strong> for the Stellantis collaboration 🎉</span>
     </div>
     <div class="news-item">
       <span class="news-date">2024</span>
-      <span class="news-text">New paper published at <strong>IEEE ISSREW 2024</strong>: "Using Boundary Objects for Continuous Compliance in Automotive Development."</span>
+      <span class="news-text">New paper at <strong>IEEE ISSREW 2024</strong>: "Using Boundary Objects for Continuous Compliance in Automotive Development."</span>
     </div>
   </div>
 </section>
@@ -756,23 +915,16 @@
 <!-- CONTACT -->
 <section id="contact">
   <div class="section-label">Contact</div>
-  <p class="reveal" style="color: #9099af; font-size: 15px; max-width: 480px;">
-    Open to roles and collaborations in systems engineering, MBSE, and functional safety
-    for automotive and embedded platforms.
+  <p class="reveal" style="color: #9099af; font-size: 15px; max-width: 520px;">
+    Open to faculty positions, research collaborations, and industry roles in software
+    safety assurance, MBSE, and safety-critical systems.
   </p>
   <div class="contact-row reveal">
-    <a class="contact-link" href="mailto:fasiava@gmail.com">
-      ✉ fasiava@gmail.com
-    </a>
-    <a class="contact-link" href="https://linkedin.com/in/faezeh-siavashi" target="_blank">
-      in LinkedIn
-    </a>
-    <a class="contact-link" href="http://github.com/fasia" target="_blank">
-      ⌥ GitHub
-    </a>
-    <a class="contact-link" href="https://scholar.google.com/citations?hl=en&user=3LmJakUAAAAJ" target="_blank">
-       scholar Google Scholar
-    </a>
+    <a class="contact-link" href="mailto:fasiava@gmail.com">✉ fasiava@gmail.com</a>
+    <a class="contact-link" href="https://www.linkedin.com/in/faezeh-siavashi/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="contact-link" href="https://github.com/fasia" target="_blank" rel="noopener">GitHub</a>
+    <a class="contact-link" href="https://scholar.google.com/citations?hl=en&user=3LmJakUAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+    <a class="contact-link" href="https://orcid.org/0000-0001-8072-6167" target="_blank" rel="noopener">ORCID</a>
   </div>
 </section>
 
